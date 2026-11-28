@@ -4,3 +4,11 @@ description: "Почему на мобильном интернете откры
 lang: ru
 theme: jekyll-theme-primer
 exclude: [src]
+url: "https://kochurin.github.io"
+baseurl: "/whitelist-guide"
+plugins:
+  - jekyll-sitemap
+  - jekyll-seo-tag
+  - jekyll-relative-links
+relative_links:
+  enabled: true
