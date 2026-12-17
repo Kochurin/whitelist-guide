@@ -1,6 +1,6 @@
 ---
 title: "VPN на телевизоре: Android TV и Apple TV"
-description: "Как поставить VPN на телевизор Android TV и Apple TV: приложения Happ, vpn4tv, Shadowrocket, Stash и YouTube без рекламы"
+description: "Как поставить VPN на телевизор Android TV и Apple TV: приложения Happ, vpn4tv, Shadowrocket и Stash"
 ---
 
 # VPN на телевизоре: Android TV и Apple TV
@@ -28,10 +28,6 @@ YouTube на телевизоре удобнее, чем на телефоне, 
 ![Инструкция для Android TV](https://raw.githubusercontent.com/Kochurin/whitelist-guide/main/skriny/androidTV-Happ.png)
 
 ![Инструкция для Apple TV](https://raw.githubusercontent.com/Kochurin/whitelist-guide/main/skriny/appleTV-Stash.png)
-
-## YouTube без рекламы
-
-В списке серверов есть «Москва [YouTube Без рекламы]». Через него YouTube показывает ролики без рекламы, на телевизоре это особенно приятно
 
 ## Телевизор, приставка и ещё куча техники
 
