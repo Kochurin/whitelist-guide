@@ -34,7 +34,7 @@
 ## Как подключить
 
 1. Откройте бота [@SkyrimVPN_bot](https://t.me/SkyrimVPN_bot?start=gitguide) и нажмите /start. Бот предложит 3 дня бесплатно
-2. Если Telegram на мобильном не грузится, сначала подключите [прокси](https://github.com/Kochurin/telegram-mtproto-proxy) или зайдите через Wi-Fi. Без Telegram можно оформить на [сайте](https://skyrim.connecto.lol/?utm_source=gitguide), вход по почте
+2. Если Telegram на мобильном не грузится, сначала подключите [прокси](https://github.com/Kochurin/telegram-mtproto-proxy) или зайдите через Wi-Fi. Без Telegram можно оформить на [сайте](https://skyrim.connecto.click/?utm_source=gitguide), вход по почте
 3. В боте: «Подписка» → «Подключиться». Откроется ваша личная страница подписки, выберите на ней устройство и приложение. Ссылку на неё никому не передавайте
 4. Поставьте приложение и нажмите «Добавить подписку». Если у вас российский App Store и приложения там нет, напишите в поддержку, пришлём инструкцию по смене региона
 5. В списке серверов выберите «📱 Мобильный | АВТО»
@@ -69,7 +69,7 @@
 ## Ссылки
 
 - Бот: [@SkyrimVPN_bot](https://t.me/SkyrimVPN_bot?start=gitguide)
-- Сайт: [skyrim.connecto.lol](https://skyrim.connecto.lol/?utm_source=gitguide)
+- Сайт: [skyrim.connecto.click](https://skyrim.connecto.click/?utm_source=gitguide)
 - Поддержка: [@SkyrimVPN_help_bot](https://t.me/SkyrimVPN_help_bot)
 - Канал: [@skyrimVPN](https://t.me/skyrimVPN)
 - Прокси для Telegram: [@mtpproxytg](https://t.me/mtpproxytg) · [список на GitHub](https://github.com/Kochurin/telegram-mtproto-proxy)
