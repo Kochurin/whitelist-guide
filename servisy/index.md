@@ -1,6 +1,6 @@
 ---
 title: "Не работает YouTube, Instagram, Discord: что делать"
-description: "Почему в России не открываются YouTube, Instagram, Discord, ChatGPT, Gemini и звонки в WhatsApp, что делать и как быть, если не заходит Roblox"
+description: "Почему в России не открываются YouTube, Instagram, Discord, ChatGPT, Gemini, WhatsApp и Telegram, что делать и как быть, если не заходит Roblox"
 ---
 
 # Не работает сервис: что делать
@@ -27,8 +27,8 @@ description: "Почему в России не открываются YouTube, 
 
 ## Мессенджеры
 
-- [Не работают звонки в WhatsApp: что делать](whatsapp.md)
-- [Telegram тормозит или не грузит: прокси и VPN](telegram.md)
+- [WhatsApp не работает в России: как открыть и звонить](whatsapp.md)
+- [Telegram не работает в России: прокси и VPN](telegram.md)
 
 ## Игры
 
