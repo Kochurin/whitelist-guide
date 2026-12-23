@@ -1,6 +1,6 @@
 ---
-title: "Не работает сервис в России: инструкции по YouTube, Instagram, Discord, ChatGPT и другим"
-description: "Почему в России не открываются YouTube, Instagram, Discord, ChatGPT, Gemini, WhatsApp-звонки и Roblox, и что делать в каждом случае"
+title: "Не работает YouTube, Instagram, Discord: что делать"
+description: "Почему в России не открываются YouTube, Instagram, Discord, ChatGPT, Gemini и звонки в WhatsApp, что делать и как быть, если не заходит Roblox"
 ---
 
 # Не работает сервис: что делать
@@ -32,7 +32,7 @@ description: "Почему в России не открываются YouTube, 
 
 ## Игры
 
-- [Roblox не работает в России: как зайти в игру](roblox.md)
+- [Roblox не заходит в России: что проверить](roblox.md)
 
 ---
 

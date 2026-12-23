@@ -1,5 +1,5 @@
-title: "Белые списки на мобильном интернете"
-tagline: "почему не открываются сайты и что делать"
+title: "SkyrimVPN"
+tagline: "белые списки на мобильном интернете, что делать"
 description: "Почему на мобильном интернете открываются только Госуслуги и банки, почему обычный VPN не подключается и как обойти белые списки: пошагово для Android, iPhone, телевизора и роутера"
 lang: ru
 theme: jekyll-theme-primer
@@ -10,5 +10,11 @@ plugins:
   - jekyll-sitemap
   - jekyll-seo-tag
   - jekyll-relative-links
+defaults:
+  - scope:
+      path: "README.md"
+    values:
+      title: "Белые списки на мобильном интернете: что делать"
+      image: /social-preview.png
 relative_links:
   enabled: true
