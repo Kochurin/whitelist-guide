@@ -12,6 +12,10 @@
     <div class="container-lg px-3 my-5 markdown-body">
       <p><strong><a href="{{ "/" | absolute_url }}">Белые списки на мобильном интернете</a></strong></p>
 
+      {% unless page.url contains "podklyuch" %}
+      <p>Нужно, чтобы открылось прямо сейчас? <a href="https://t.me/SkyrimVPN_bot?start=seo_top"><strong>SkyrimVPN, 3 дня бесплатно в Telegram</strong></a></p>
+      {% endunless %}
+
       {{ content }}
     </div>
   </body>
